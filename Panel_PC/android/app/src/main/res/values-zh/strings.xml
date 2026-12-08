@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Panel PC</string>
+    <string name="addr_title">电脑地址</string>
+    <string name="addr_msg">请输入电脑上 PanelPC.exe 显示的 Tailscale 地址。</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="no_conn">无法连接</string>
+    <string name="err_conn">无法连接到电脑。\n\n请确认手机上的 Tailscale 已开启，并且电脑上正在运行 PanelPC.exe。</string>
+    <string name="err_http">电脑拒绝了连接（代码 %1$d）。\n\n通常是因为手机上的 Tailscale 没有开启。</string>
+    <string name="retry">重试</string>
+    <string name="open_ts">打开 Tailscale</string>
+    <string name="change_addr">更改地址</string>
+</resources>

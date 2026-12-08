@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Panel PC</string>
+    <string name="addr_title">Адрес ПК</string>
+    <string name="addr_msg">Введите адрес Tailscale, который показывает PanelPC.exe на вашем ПК.</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="no_conn">Нет соединения</string>
+    <string name="err_conn">Не удалось подключиться к ПК.\n\nПроверьте, что Tailscale включён на этом телефоне и PanelPC.exe запущен на ПК.</string>
+    <string name="err_http">ПК отклонил подключение (код %1$d).\n\nОбычно так бывает, когда Tailscale выключен на этом телефоне.</string>
+    <string name="retry">Повторить</string>
+    <string name="open_ts">Открыть Tailscale</string>
+    <string name="change_addr">Изменить адрес</string>
+</resources>

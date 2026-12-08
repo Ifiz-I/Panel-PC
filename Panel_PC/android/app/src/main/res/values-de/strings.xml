@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Panel PC</string>
+    <string name="addr_title">PC-Adresse</string>
+    <string name="addr_msg">Gib die Tailscale-Adresse ein, die PanelPC.exe auf deinem PC anzeigt.</string>
+    <string name="save">Speichern</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="no_conn">Keine Verbindung</string>
+    <string name="err_conn">Verbindung zum PC nicht möglich.\n\nPrüfe, ob Tailscale auf diesem Handy aktiv ist und PanelPC.exe auf dem PC läuft.</string>
+    <string name="err_http">Der PC hat die Verbindung abgelehnt (Code %1$d).\n\nDas passiert meist, wenn Tailscale auf diesem Handy ausgeschaltet ist.</string>
+    <string name="retry">Erneut versuchen</string>
+    <string name="open_ts">Tailscale öffnen</string>
+    <string name="change_addr">Adresse ändern</string>
+</resources>
