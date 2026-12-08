@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Panel PC</string>
+    <string name="addr_title">PCのアドレス</string>
+    <string name="addr_msg">PCのPanelPC.exeに表示されるTailscaleアドレスを入力してください。</string>
+    <string name="save">保存</string>
+    <string name="cancel">キャンセル</string>
+    <string name="no_conn">接続できません</string>
+    <string name="err_conn">PCに接続できませんでした。\n\nこのスマホでTailscaleがオンになっていること、PCでPanelPC.exeが起動していることを確認してください。</string>
+    <string name="err_http">PCが接続を拒否しました（コード %1$d）。\n\nこのスマホでTailscaleがオフのときによく起こります。</string>
+    <string name="retry">再試行</string>
+    <string name="open_ts">Tailscaleを開く</string>
+    <string name="change_addr">アドレスを変更</string>
+</resources>
